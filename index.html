@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111827"><meta name="description" content="Your daily quotes, synced from Notion.">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/icon.svg">
+<link rel="icon" href="/icon.svg"><link rel="stylesheet" href="/styles.css">
+<title>QuotePad</title>
+</head>
+<body>
+<header class="topbar"><div class="brand"><span class="brandmark">q.</span><div><strong>QuotePad</strong><small>Your daily reading shelf</small></div></div><button id="refresh" class="iconbtn" aria-label="Refresh quotes">↻</button></header>
+<main>
+<section class="welcome"><div class="eyebrow">YOUR PERSONAL QUOTE LIBRARY</div><h1>A little wisdom,<br><em>every day.</em></h1><p>Today's collection, straight from your Notion workspace.</p></section>
+<section class="connect" id="connectPanel"><div><span class="dot"></span><div><strong id="connectionTitle">Not connected yet</strong><small id="connectionText">Connect Notion to bring in your daily quotes.</small></div></div><button id="connectBtn" class="primary">Connect Notion</button></section>
+<section class="toolbar"><div><div class="eyebrow">YOUR COLLECTION</div><h2 id="sectionTitle">Daily quotes</h2></div><button id="copyAll" class="secondary" disabled>Copy all ↗</button></section>
+<div class="filters"><button class="filter active" data-filter="today">Latest</button><button class="filter" data-filter="all">All quotes</button><label class="search">⌕ <input id="search" placeholder="Search quotes or authors"></label></div>
+<div id="status" class="status">Connect Notion to load your quotes.</div>
+<div id="quotes" class="quotes"></div>
+<footer><span>Made for your daily inspiration.</span><span id="count"></span></footer>
+</main>
+<script src="/app.js"></script>
+</body></html>
